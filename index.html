@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Grocery Family</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="loginScreen" class="screen">
+    <h1>Smart Grocery Family</h1>
+
+    <div class="card">
+      <h2>Create Family (Admin)</h2>
+      <input id="adminName" placeholder="Admin Name">
+      <input id="adminEmail" placeholder="Email">
+      <input id="adminPassword" type="password" placeholder="Password">
+      <input id="familyName" placeholder="Family Name">
+      <input id="familyPin" placeholder="Family PIN">
+      <button id="createFamilyBtn">Create Family</button>
+    </div>
+
+    <div class="card">
+      <h2>Join Existing Family</h2>
+      <input id="memberName" placeholder="Member Name">
+      <input id="memberEmail" placeholder="Email">
+      <input id="memberPassword" type="password" placeholder="Password">
+      <input id="joinFamilyId" placeholder="Family ID">
+      <input id="joinFamilyPin" placeholder="Family PIN">
+      <button id="joinFamilyBtn">Join Family</button>
+    </div>
+  </div>
+
+  <div id="appScreen" class="hidden">
+    <header>
+      <h2 id="familyTitle">Family</h2>
+      <div>
+        <span id="userLabel"></span>
+        <button id="logoutBtn">Logout</button>
+      </div>
+    </header>
+
+    <div class="card">
+      <h3>Create Trip</h3>
+      <input id="tripName" placeholder="Trip Name">
+      <button id="createTripBtn">Create Trip</button>
+    </div>
+
+    <div class="card">
+      <h3>Items</h3>
+      <div class="row">
+        <input id="itemName" placeholder="Item Name">
+        <input id="itemPrice" type="number" placeholder="Price">
+        <button id="addItemBtn">Add</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Quick Add To Trip</h3>
+      <div id="itemsList"></div>
+      <button id="submitTripBtn">Submit Selected Items</button>
+    </div>
+
+    <div class="card">
+      <h3>Current Trip Items</h3>
+      <div id="tripItems"></div>
+    </div>
+  </div>
+</body>
+</html>
